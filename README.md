@@ -381,9 +381,9 @@ Measured in the simulator (20000 power cuts, 13.2 million pages written,
 
 | Per page written | |
 |---|---|
-| page programs | @@PROG@@ (1.0 for the data, 0.5 for the backup of every upper page) |
-| pool erases | @@PERASE@@ (one per 127 backups: about one pool block per data block written) |
-| backups read back from flash | @@BREAD@@ (cold cache after an attach) |
+| page programs | 1.51 (1.0 for the data, 0.5 for the backup of every upper page) |
+| pool erases | 0.0048 (one per 127 backups: about one pool block per data block written) |
+| backups read back from flash | 0.003, i.e. 0.6 % of the backups (cold cache after an attach) |
 
 The pool blocks wear much faster than the data blocks: every data block
 written costs about one pool erase, spread over `pool_blocks` blocks.
