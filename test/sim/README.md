@@ -23,7 +23,7 @@ sim/
 make null          # self-test of the harness against null_guard (no protection):
                    #   2000 clean reboots -> must report 0 failures
                    #   2000 power cuts    -> must REPORT failures (--expect-fail)
-make real          # harness + ../../mlcguard/mlcguard_core.c, 300-cut smoke run
+make real          # harness + ../../mlcguard_core.c, 300-cut smoke run
 make test          # directed tests + 2000-cut run against the real core
 make test-faults   # torn-mixed, program/erase failure injection, tiny pool,
                    #   small geometry, async scrub, lazy recovery, page-by-page
@@ -38,7 +38,7 @@ make SEED=7 CUTS=5000 test     # other seeds / lengths
 The `cutloop-*`, `tests-*` and `make null|real|test` builds use
 `-O2 -g -Wall -Wextra -fsanitize=address,undefined`. The `*-fast` binaries
 skip the sanitizers; `make soak` uses them. Against the real core the build
-uses `-DMG_USERSPACE -I../../mlcguard`. The null build uses `contract/`, so it
+uses `-DMG_USERSPACE -I../..`. The null build uses `contract/`, so it
 also works without the core.
 
 Useful `cutloop` options (see `cutloop --help`):

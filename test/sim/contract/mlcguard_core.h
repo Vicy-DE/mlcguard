@@ -2,7 +2,7 @@
 /*
  * Transcription of the mlcguard core API contract, used ONLY by the null_guard
  * build ("make null"). "make real" compiles the harness against the real
- * ../../mlcguard/mlcguard_core.h instead, so any drift between this file and
+ * ../../mlcguard_core.h instead, so any drift between this file and
  * the real header shows up as a compile error there, not as a silent mismatch.
  */
 #ifndef MLCGUARD_CORE_H
@@ -57,7 +57,7 @@ void mg_get_stats(const struct mg_dev *d, struct mg_stats *s);
 int  mg_page_is_lower(u32 page, u32 ppb);
 int  mg_partner_lower(u32 upper_page, u32 ppb);   /* -1 if lower */
 
-/* Additions used by the harness (see ../../mlcguard/mlcguard_core.h) */
+/* Additions used by the harness (see ../../mlcguard_core.h) */
 #define MG_RO_HARD		1
 #define MG_RO_PATCH_LIMIT	2
 int  mg_sync(struct mg_dev *d);   /* close the newest BACKUP with a CLEAN record */

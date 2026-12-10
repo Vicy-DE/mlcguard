@@ -3,7 +3,7 @@
 #
 #   make null    build harness + null_guard (no protection) and run the
 #                self-test: 0 failures without cuts, failures detected with cuts
-#   make real    build harness + ../../mlcguard/mlcguard_core.c, short cut run
+#   make real    build harness + ../../mlcguard_core.c, short cut run
 #   make test    directed tests + a 2000-cut run against the real core
 #   make soak    50000 cuts against the real core (non-sanitizer build)
 #   make test-faults   extra real-core runs: torn-mixed, fail injection, tiny
@@ -15,10 +15,10 @@
 #                      without scrubbing (no patch may accumulate)
 #   make asan    sanitizer builds only      make fast   non-sanitizer builds only
 #
-# Variables: SEED=1 CUTS=2000 SOAK_CUTS=50000 CORE_DIR=../../mlcguard
+# Variables: SEED=1 CUTS=2000 SOAK_CUTS=50000 CORE_DIR=../..
 
 CC        ?= gcc
-CORE_DIR  ?= ../../mlcguard
+CORE_DIR  ?= ../..
 SEED      ?= 1
 CUTS      ?= 2000
 SOAK_CUTS ?= 50000
