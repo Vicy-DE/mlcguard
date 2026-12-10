@@ -1,0 +1,23 @@
+# build products
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+.*.cmd
+*.a
+*.so
+Module.symvers
+modules.order
+.tmp_versions/
+build-user/
+__pycache__/
+*.pyc
+*.log
+.cache/
+secrets.sh
+# test binaries
+cutloop-*
+tests-*
+*-fast
